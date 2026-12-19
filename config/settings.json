@@ -1,0 +1,17 @@
+{
+  "appName": "NeoShell",
+  "theme": "dark",
+  "taskbarPosition": "bottom",
+  "widgets": {
+    "clock": true,
+    "systemMonitor": true,
+    "weather": true,
+    "calendar": true
+  },
+  "weather": {
+    "provider": "Open-Meteo",
+    "latitude": 52.2297,
+    "longitude": 21.0122,
+    "locationName": "Warsaw"
+  }
+}
