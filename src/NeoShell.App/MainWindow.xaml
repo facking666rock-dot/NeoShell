@@ -94,7 +94,7 @@
                         BorderThickness="1" CornerRadius="18" Padding="20" Margin="0,0,0,14">
                     <StackPanel>
                         <TextBlock Text="ПОГОДА" FontSize="10" Foreground="{StaticResource MutedBrush}"
-                                   CharacterSpacing="160"/>
+                                   />
                         <DockPanel Margin="0,10,0,0">
                             <TextBlock Text="☁" FontSize="34" Margin="0,0,14,0"/>
                             <StackPanel>
